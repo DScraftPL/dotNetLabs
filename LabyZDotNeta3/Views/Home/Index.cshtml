@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@{
+    
+    var value = ViewData["random"]?.ToString();
+    if (!string.IsNullOrEmpty(value) && Double.TryParse(value, out double random))
+    {
+        if(random > 0.5) {
+            ViewData["random_class"] = "red-border";
+        }
+    }
+}
+
+<style>
+    .red-border {
+        background: red;
+    }
+</style>
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    @DateTime.Now.ToString("dddd, dd MMMM yyyy")
+
+    <p class="@ViewData["random_class"]">@ViewData["random"]</p>
+
+
+</div>

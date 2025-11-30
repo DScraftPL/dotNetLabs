@@ -1,0 +1,66 @@
+﻿@model LabyZDotNeta5.Models.Movie
+<h1>Details</h1>
+<div>
+    <h4>Movie</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Title)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Title)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Description)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Description)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Rating)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Rating)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TrailerLink)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TrailerLink, "Trailer")
+            @* <a href="@Model.TrailerLink" target="_blank">Trailer</a> *@
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>
+@if (Model != null && !string.IsNullOrEmpty(Model.TrailerLink))
+{
+    @if (Uri.IsWellFormedUriString(Model.TrailerLink, UriKind.Absolute))
+    {
+        var embedUrl = Model.TrailerLink.Replace("watch?v=", "embed/");
+
+        <div style="margin-top: 20px;">
+            <h4>Trailer Preview</h4>
+            <iframe width="640" height="360"
+                    src="@embedUrl"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+        </div>
+    }
+    else
+    {
+        <div>
+            <h4>Link is not valid</h4>
+        </div>
+    }
+
+}
+else
+{
+    <div>
+        <h4>Link is null or empty</h4>
+    </div>
+}

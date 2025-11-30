@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\views\\home\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\views\\home\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\views\\home\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\views\\home\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\models\\invoiceline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\models\\invoiceline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\models\\album.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\models\\album.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\data\\chinookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\data\\chinookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "LabyZDotNeta7\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T18:37:37.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvoiceLine.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\InvoiceLine.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Models\\InvoiceLine.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\InvoiceLine.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Models\\InvoiceLine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:36:41.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\Employee.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:36:40.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\Artist.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Models\\Artist.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\Artist.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Models\\Artist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:36:38.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Album.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\Album.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Models\\Album.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Models\\Album.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Models\\Album.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:36:37.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChinookDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\ChinookDbContext.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Data\\ChinookDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\ChinookDbContext.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Data\\ChinookDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:36:23.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "00000000000000_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:36:19.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:18:29.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LabyZDotNeta7\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T18:27:27.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
+              "RelativeToolTip": "LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAABoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:08:02.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Program.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Program.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:17:42.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
+              "RelativeToolTip": "LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T18:16:49.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "LabyZDotNeta7\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T18:35:15.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:20:19.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta7\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LabyZDotNeta7\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:17:07.959Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

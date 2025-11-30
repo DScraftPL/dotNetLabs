@@ -1,0 +1,44 @@
+﻿@model IEnumerable<LabyZDotNeta7.Models.Invoice>
+
+@{
+    ViewData["Title"] = "My Orders";
+}
+
+<h1>View</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Invoice ID</th>
+            <th>Date</th>
+            <th>Full Address</th>
+            <th>Total</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                <a asp-action="OrderDetails" asp-route-id="@item.InvoiceId">@item.InvoiceId</a>
+            </td>
+            <td>
+                @item.InvoiceDate.ToString("yyyy-MM-dd")
+            </td>
+            <td>
+                @($"{item.BillingAddress}, {item.BillingCity}, {item.BillingState}, {item.BillingCountry}")
+            </td>
+            <td>
+                @item.Total.ToString("C")
+            </td>
+            <td>
+                <a asp-action="OrderDetails" asp-route-id="@item.InvoiceId">View</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

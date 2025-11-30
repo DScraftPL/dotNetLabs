@@ -1,0 +1,33 @@
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+
+namespace LabyZDotNeta4.Pages;
+
+public class IndexModel : PageModel
+{
+    private readonly ILogger<IndexModel> _logger;
+
+
+    public required List<string> Images { get; set; }
+    private string imagesDir;
+
+    public IndexModel(IWebHostEnvironment environment, ILogger<IndexModel> logger)
+    {
+        _logger = logger;
+        imagesDir = Path.Combine(environment.WebRootPath, "images");
+    }
+
+    private void UpdateFileList()
+    {
+        Images = new List<string>();
+        foreach (var item in Directory.EnumerateFiles(imagesDir).ToList())
+        {
+            Images.Add(Path.GetFileName(item));
+        }
+    }
+
+    public void OnGet()
+    {
+        UpdateFileList();
+    }
+}

@@ -1,0 +1,12 @@
+﻿@model int
+@{
+    int rating = Math.Min(Model, 5);
+    rating = Math.Max(rating, 0);
+}
+@for (int i = 0; i < rating; i++)
+{
+    @Html.Raw("&#x2605;")
+}@for (int i = 0; i < 5 - rating; i++)
+{
+    @Html.Raw("&#x2606;")
+}

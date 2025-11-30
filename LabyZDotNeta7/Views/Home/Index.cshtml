@@ -1,0 +1,24 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<LabyZDotNeta7.Areas.Identity.Data.ApplicationUser> SignInManager
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+
+    @if (SignInManager.IsSignedIn(User))
+    {
+        <a asp-action="MyOrders">My Orders</a>
+    }
+
+    <div>
+        <ul>
+            @foreach (var item in Model)
+            {
+                <li>@item.Email</li>
+            }
+        </ul>
+    </div>
+</div>
