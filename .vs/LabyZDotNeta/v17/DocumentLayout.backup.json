@@ -3,24 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\middleware\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\middleware\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\services\\foxserviceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\services\\foxserviceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\views\\home\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\views\\home\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\controllers\\foxcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\controllers\\foxcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta7\\views\\home\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B3E53660-24B8-BC3A-26CF-E99992D1BE03}|LabyZDotNeta7\\LabyZDotNeta7.csproj|solutionrelative:labyzdotneta7\\views\\home\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\services\\foxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\services\\foxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\data\\foxesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\data\\foxesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\models\\fox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\models\\fox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\labyzdotneta8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\labyzdotneta8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|c:\\users\\user\\documents\\dotnet\\labyzdotneta\\labyzdotneta8\\data\\ifoxesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523FA69F-CCCF-4525-AE50-FBDDBDB46438}|LabyZDotNeta8\\LabyZDotNeta8.csproj|solutionrelative:labyzdotneta8\\data\\ifoxesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +46,125 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "LabyZDotNeta7\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "FoxService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Services\\FoxService.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Services\\FoxService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Services\\FoxService.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Services\\FoxService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwH8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T18:20:19.775Z",
+              "WhenOpened": "2025-11-30T15:43:17.128Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoxesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Data\\FoxesRepository.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Data\\FoxesRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Data\\FoxesRepository.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Data\\FoxesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:13:54.772Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Program.cs",
-              "RelativeDocumentMoniker": "LabyZDotNeta7\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Program.cs",
-              "RelativeToolTip": "LabyZDotNeta7\\Program.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAiwFIAAAANAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Program.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Program.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEkAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T18:17:42.869Z",
+              "WhenOpened": "2025-11-30T15:13:44.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFoxesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Data\\IFoxesRepository.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Data\\IFoxesRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Data\\IFoxesRepository.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Data\\IFoxesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:13:14.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Fox.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Models\\Fox.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Models\\Fox.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Models\\Fox.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Models\\Fox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:12:46.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LabyZDotNeta8.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\LabyZDotNeta8.csproj",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\LabyZDotNeta8.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\LabyZDotNeta8.csproj",
+              "RelativeToolTip": "LabyZDotNeta8\\LabyZDotNeta8.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T15:12:43.588Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Middleware\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Middleware\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Middleware\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Middleware\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:54:34.325Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "LabyZDotNeta7\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "LabyZDotNeta7\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Title": "FoxServiceException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Services\\FoxServiceException.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Services\\FoxServiceException.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Services\\FoxServiceException.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Services\\FoxServiceException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T18:17:07.959Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "OrderDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
-              "RelativeDocumentMoniker": "LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
-              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
-              "RelativeToolTip": "LabyZDotNeta7\\Views\\Home\\OrderDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-28T18:16:49.403Z",
+              "WhenOpened": "2025-11-30T15:54:05.93Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "MyOrders.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
-              "RelativeDocumentMoniker": "LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
-              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
-              "RelativeToolTip": "LabyZDotNeta7\\Views\\Home\\MyOrders.cshtml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-28T17:08:02.791Z",
+              "Title": "FoxController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Controllers\\FoxController.cs",
+              "RelativeDocumentMoniker": "LabyZDotNeta8\\Controllers\\FoxController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\LabyZDotNeta\\LabyZDotNeta8\\Controllers\\FoxController.cs",
+              "RelativeToolTip": "LabyZDotNeta8\\Controllers\\FoxController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:13:29.6Z",
               "EditorCaption": ""
             }
           ]

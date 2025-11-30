@@ -1,8 +1,7 @@
-﻿using LabyZDotNeta8.Data;
-using LabyZDotNeta8.Models;
+﻿using LabyZDotNeta8.Models;
 using LiteDB;
 
-namespace LabyZDotNeta8
+namespace LabyZDotNeta8.Data
 {
     public class FoxesRepository : IFoxesRepository
     {

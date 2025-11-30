@@ -1,5 +1,7 @@
 ﻿using LabyZDotNeta8.Data;
 using LabyZDotNeta8.Models;
+using LabyZDotNeta8.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -9,20 +11,20 @@ namespace LabyZDotNeta8.Controllers
     [ApiController]
     public class FoxController : ControllerBase
     {
-        private readonly IFoxesRepository _foxesRepository;
 
-        // Konstruktor z wstrzykiwaniem zależności
-        public FoxController(IFoxesRepository foxesRepository)
+        private readonly FoxService _foxService;
+
+        public FoxController(FoxService foxService)
         {
-            _foxesRepository = foxesRepository;
+            _foxService = foxService;
         }
 
         // GET: api/Fox
         // Zwraca listę wszystkich lisów
         [HttpGet]
-        public IEnumerable<Fox> Get()
+        public IActionResult Get()
         {
-            return _foxesRepository.GetAll();
+            return _foxService.GetAll();
         }
 
         // GET: api/Fox/5
@@ -30,34 +32,28 @@ namespace LabyZDotNeta8.Controllers
         [HttpGet("{id}")]
         public IActionResult Get(int id)
         {
-            var fox = _foxesRepository.Get(id);
-
-            if (fox == null)
-            {
-                return NotFound();
-            }
-
-            return Ok(fox);
+            return _foxService.Get(id);
         }
 
         // POST: api/Fox
         // Dodawanie nowego lisa
         [HttpPost]
+        [Authorize]
         public IActionResult Post([FromBody] Fox fox)
         {
-            _foxesRepository.Add(fox);
-            return CreatedAtAction(nameof(Get), new { id = fox.Id }, fox);
+            return _foxService.Add(fox);
         }
 
         [HttpPut("love/{id}")]
         public IActionResult Love(int id)
         {
-            var fox = _foxesRepository.Get(id);
-            if (fox == null)
-                return NotFound();
-            fox.Loves++;
-            _foxesRepository.Update(id, fox);
-            return Ok(fox);
+            return _foxService.Love(id);
+        }
+
+        [HttpPut("hate/{id}")]
+        public IActionResult Hate(int id)
+        {
+            return _foxService.Hate(id);
         }
     }
 }

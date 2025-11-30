@@ -1,63 +1,67 @@
+using AspNetCore.Authentication.Basic;
 using LabyZDotNeta8.Data;
-using LabyZDotNeta8;
+using LabyZDotNeta8.Middleware;
+using LabyZDotNeta8.Services;
+using System.Security.Claims;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
+builder.Services.AddScoped<FoxService>();
 
+builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddProblemDetails();
 builder.Services
 .AddAuthentication(BasicDefaults.AuthenticationScheme)
+
 .AddBasic(options =>
 {
-options.Realm = "Fox API";
-options.Events = new BasicEvents
-{
-    OnValidateCredentials = async (context) =>
-
+    options.Realm = "Fox API";
+    options.Events = new BasicEvents
     {
-        var user = context.Username;
-        var isValid = user == "user" &&
-        context.Password == "password";
-        if (isValid)
+        OnValidateCredentials = async (context) =>
         {
-            context.Response.Headers.Add(
-            "ValidationCustomHeader",
-            "From OnValidateCredentials"
-            );
-            var claims = new[]
+            var user = context.Username;
+            var isValid = user == "user" &&
+    context.Password == "password";
+            if (isValid)
             {
-new Claim(
-ClaimTypes.NameIdentifier,
-context.Username,
-ClaimValueTypes.String,
-context.Options.ClaimsIssuer
-),
-new Claim(
-ClaimTypes.Name,
-context.Username,
-ClaimValueTypes.String,
-context.Options.ClaimsIssuer
-)
-};
-            context.Principal = new ClaimsPrincipal(
-            new ClaimsIdentity(claims,
-            context.Scheme.Name)
-            );
-            context.Success();
+                context.Response.Headers.Append("ValidationCustomHeader", "From OnValidateCredentials");
+                var claims = new[]
+                {
+                    new Claim(
+                        ClaimTypes.NameIdentifier,
+                        context.Username,
+                        ClaimValueTypes.String,
+                        context.Options.ClaimsIssuer
+                    ),
+                    new Claim(
+                        ClaimTypes.Name,
+                        context.Username,
+                        ClaimValueTypes.String,
+                        context.Options.ClaimsIssuer
+                    )
+                };
+                context.Principal = new ClaimsPrincipal(
+                    new ClaimsIdentity(claims, context.Scheme.Name)
+                );
+                context.Success();
+            }
+            else
+            {
+                context.NoResult();
+            }
         }
-        else
-        {
-            context.NoResult();
-        }
-    }
-};
+    };
 });
-    // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-    builder.Services.AddOpenApi();
 
-builder.Services.AddSingleton<IFoxesRepository,FoxesRepository>();
+
+
+builder.Services.AddOpenApi();
+
+builder.Services.AddSingleton<IFoxesRepository, FoxesRepository>();
 
 var app = builder.Build();
 
@@ -66,6 +70,8 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
+
+app.UseExceptionHandler();
 
 app.UseAuthentication();
 app.UseAuthorization();
